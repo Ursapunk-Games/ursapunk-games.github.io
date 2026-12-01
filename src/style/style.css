@@ -5,7 +5,7 @@
     --brown: #652b1b;
     --lightbrown: #b97e4a;
     --white: #fffcf7;
-    
+    --darkgreen: #234036;
 }
 
 body, html{
@@ -15,11 +15,20 @@ body, html{
 }
 
 .header{
-    background-color: var(--darkblue);
+    height: auto;
+    display: flex;
+    position: fixed;
+    background-color: var(--darkgreen);
+    justify-content: center;
+    width: stretch;
 
-    a{
-        align-content: center;
+    img{
+        margin: 0.5rem;
     }
+}
+
+.div_center_to_page{
+    display: flex;
 }
 
 h1{
@@ -116,16 +125,19 @@ footer{
 
 @media only screen and (max-width:800px){
 
+    /* HEADER */
+    .div_center_to_page{
+        width: 100vw;
+    }
+
     /* MAINPAGE */
 
     .header{
-        height: auto;
-        display: flex;
-
        img{
+        height: 54px;
+        vertical-align: top;
         display: flex;
         justify-content: left;
-        width: 100px;
         }
 
         ul{
@@ -264,14 +276,16 @@ footer{
 
 @media only screen and (min-width:800px){
     
-.header{
-        height: 70px;
-        display: flex;
+    /* HEADER */
+    .div_center_to_page{
+        width: 60vw;
+    }
 
+    .header{
        img{
+        height: stretch;
         display: flex;
         justify-content: left;
-        width: 150px;
         padding-left: 2rem;
         }
     }
